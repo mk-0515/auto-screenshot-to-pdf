@@ -2,13 +2,34 @@
 
 ビューアのページを自動で送り、指定範囲の画像を順番に1つのPDFにまとめます。
 
-[ZIPをダウンロード](https://github.com/mk-0515/auto-screenshot-to-pdf/archive/refs/heads/main.zip) · [改善点を投稿する](https://github.com/mk-0515/auto-screenshot-to-pdf/issues/new?template=feedback.yml)
+## OS別ダウンロード
 
-## ダウンロードと解凍
+使っているOSを選んでZIPをダウンロードします。各ZIPに、そのOS用のファイルと手順書が入っています。
 
-GitHubのトップで **Code → Download ZIP** を選び、ZIPを解凍します。解凍したフォルダにある起動ファイルを、OSに合わせて選びます。
+| OS | ダウンロード |
+| --- | --- |
+| Windows | [Windows用ZIP](https://github.com/mk-0515/auto-screenshot-to-pdf/releases/download/v0.1.0/auto-screenshot-to-pdf-windows.zip) |
+| macOS（試作版） | [Mac用ZIP](https://github.com/mk-0515/auto-screenshot-to-pdf/releases/download/v0.1.0/auto-screenshot-to-pdf-macos-preview.zip) |
+| Linux・X11（試作版） | [Linux用ZIP](https://github.com/mk-0515/auto-screenshot-to-pdf/releases/download/v0.1.0/auto-screenshot-to-pdf-linux-x11-preview.zip) |
 
-![GitHubのCodeメニューからDownload ZIPを選ぶ図](guide-download.png)
+ZIPを解凍し、出てきたフォルダ内の **README.md** を開きます。下はWindows用ZIPを解凍した例です。
+
+![Windows用ZIPを解凍したフォルダでREADME.mdを選んだ画面](guide-extracted.jpg)
+
+[リリース一覧](https://github.com/mk-0515/auto-screenshot-to-pdf/releases) · [改善点を投稿する](https://github.com/mk-0515/auto-screenshot-to-pdf/issues/new?template=feedback.yml)
+
+<details>
+<summary>ソース一式を Code → Download ZIP から取得する</summary>
+
+リポジトリにある全OSのソースをまとめて取得したいときは、ファイル一覧の上にある緑の **Code** を押し、**Download ZIP** を選びます。
+
+![GitHubのリポジトリで緑のCodeボタンがある位置](https://docs.github.com/assets/cb-13128/images/help/repository/code-button.png)
+
+[GitHub Docsの画面例](https://docs.github.com/en/repositories/working-with-files/using-files/downloading-source-code-archives#downloading-source-code-archives-from-the-repository-view)
+
+![CodeメニューからDownload ZIPを選ぶ図](guide-download.png)
+
+</details>
 
 ## Windowsで使う
 
