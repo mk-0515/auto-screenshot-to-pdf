@@ -4,17 +4,17 @@
 
 ## OS別ダウンロード
 
-使っているOSを選んでZIPをダウンロードします。各ZIPに、そのOS用のファイルと手順書が入っています。
+使っているOSを選んでZIPをダウンロードします。ZIPには、そのOSで実行するためのPythonファイルが入っています。
 
 | OS | ダウンロード |
 | --- | --- |
-| Windows | [Windows用ZIP](https://github.com/mk-0515/auto-screenshot-to-pdf/releases/download/v0.1.0/auto-screenshot-to-pdf-windows.zip) |
-| macOS（試作版） | [Mac用ZIP](https://github.com/mk-0515/auto-screenshot-to-pdf/releases/download/v0.1.0/auto-screenshot-to-pdf-macos-preview.zip) |
-| Linux・X11（試作版） | [Linux用ZIP](https://github.com/mk-0515/auto-screenshot-to-pdf/releases/download/v0.1.0/auto-screenshot-to-pdf-linux-x11-preview.zip) |
+| Windows | [Windows用ZIP](https://github.com/mk-0515/auto-screenshot-to-pdf/releases/download/v0.1.1/auto-screenshot-to-pdf-windows.zip) |
+| macOS（試作版） | [Mac用ZIP](https://github.com/mk-0515/auto-screenshot-to-pdf/releases/download/v0.1.1/auto-screenshot-to-pdf-macos-preview.zip) |
+| Linux・X11（試作版） | [Linux用ZIP](https://github.com/mk-0515/auto-screenshot-to-pdf/releases/download/v0.1.1/auto-screenshot-to-pdf-linux-x11-preview.zip) |
 
-ZIPを解凍し、出てきたフォルダ内の **README.md** を開きます。下はWindows用ZIPを解凍した例です。
+ZIPを解凍し、このページのOS別手順に進みます。下はWindows用ZIPを解凍した例です。Windows版の起動ファイルは `app.py` です。
 
-![Windows用ZIPを解凍したフォルダでREADME.mdを選んだ画面](guide-extracted.jpg)
+![Windows用ZIPを解凍したフォルダ。起動ファイルのapp.pyと実行に必要なPythonファイル](guide-extracted.jpg)
 
 [リリース一覧](https://github.com/mk-0515/auto-screenshot-to-pdf/releases) · [改善点を投稿する](https://github.com/mk-0515/auto-screenshot-to-pdf/issues/new?template=feedback.yml)
 
