@@ -1,0 +1,36 @@
+name: 使って気づいたこと・改善提案
+description: 自動スクショPDF化を実際に使って、困ったことや直してほしいことを知らせる
+body:
+  - type: markdown
+    attributes:
+      value: この投稿は公開されます。再現例には公開できる画像やデータをお使いください。
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 使った環境
+      options:
+        - Windows
+        - macOS
+        - Linux（X11）
+        - Linux（Wayland）
+        - その他・不明
+    validations:
+      required: true
+  - type: input
+    id: viewer
+    attributes:
+      label: 使ったビューア
+      placeholder: 例 Kindle、Chrome、PDFビューア
+  - type: textarea
+    id: feedback
+    attributes:
+      label: どこで困ったか、どうなると使いやすいか
+      description: 操作中に気づいたことを、一言でも教えてください。
+      placeholder: 例 範囲を選んで撮影したら、PDFに隣のページが少し入った。
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 再現手順やエラーの表示
+      description: 不具合なら、覚えている範囲で操作やエラーを教えてください。
